@@ -1,0 +1,7 @@
+# Audio pesado: se queda en local, no en el repo
+dataset/raw/*
+dataset/clean/*
+audio/guias/*
+audio/stems/*
+audio/out/*
+!**/.gitkeep
